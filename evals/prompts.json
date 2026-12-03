@@ -1,0 +1,17 @@
+[
+  {
+    "id": "clear-documentary-style",
+    "should_trigger": true,
+    "prompt": "请帮我写一段给本地 Qwen3-TTS Base Agent 的提示词，用指定说话人的声音读文案。用于纪录片旁白，真诚、沉稳，关键转折稍微强调，不要播音腔。原文不能改：小时候，我总觉得山路很长。后来走得多了才发现，重要的不是走得快，而是知道为什么出发。"
+  },
+  {
+    "id": "ambiguous-emotional-style",
+    "should_trigger": true,
+    "prompt": "帮我给 Agent 写提示词，用我选的参考音色把这几句念得有感情一点：事情终于告一段落了。谢谢所有一起努力的人。新的挑战很快就要开始。"
+  },
+  {
+    "id": "clear-welcome-message",
+    "should_trigger": true,
+    "prompt": "用凯哥参考音色读新员工欢迎词，清楚、亲切、稳重，像有经验的同事自然欢迎新人，不要像宣传片。请整理成可以直接给 Qwen3-TTS Base Agent 的完整提示词并保留原文：欢迎加入团队。遇到新问题时不用着急，先弄清目标，再一步一步推进。祝你在这里找到自己的节奏。"
+  }
+]
