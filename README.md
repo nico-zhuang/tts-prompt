@@ -8,7 +8,7 @@ The Skill helps turn a user's intended delivery—documentary narration, sincere
 
 ## Contents
 
-- [`skills/qwen3-tts-expression-prompt/SKILL.md`](skills/qwen3-tts-expression-prompt/SKILL.md) — installable Skill instructions.
+- [`skills/tts-prompt/SKILL.md`](skills/tts-prompt/SKILL.md) — installable Skill instructions.
 - [`evals/prompts.json`](evals/prompts.json) — three generic test prompts covering clear and ambiguous briefs.
 - [`RESEARCH.md`](RESEARCH.md) — GitHub and upstream documentation review, plus capability boundaries.
 
@@ -30,7 +30,7 @@ Instead of deciding on the user's behalf that this is a celebratory speech, the 
 
 ## Use
 
-Install or copy the `skills/qwen3-tts-expression-prompt` directory into the Agent's supported Skills directory. Trigger it when asking an Agent to improve or formulate a prompt for spoken expression with the local Qwen3-TTS Base voice-cloning workflow.
+Install or copy the `skills/tts-prompt` directory into the Agent's supported Skills directory. Trigger it when asking an Agent to improve or formulate a prompt for spoken expression with the local Qwen3-TTS Base voice-cloning workflow.
 
 The exact installation location depends on the Agent host; this repository intentionally does not include host-specific installers or model invocation scripts.
 
